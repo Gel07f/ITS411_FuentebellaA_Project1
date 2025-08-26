@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "432842328517",
+    "project_id": "its411-fuentebella",
+    "storage_bucket": "its411-fuentebella.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:432842328517:android:ad3a76bab072929d3723ac",
+        "android_client_info": {
+          "package_name": "ITS411.FUENEBELLA.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTVl68RqptzRafky6dYjdYCa_c_aXBUpc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
